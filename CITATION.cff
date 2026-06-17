@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use metal-linalg, please cite it and the references below."
+title: "metal-linalg: GPU linear-algebra factorizations on Apple Silicon via PyTorch-MPS custom Metal kernels"
+authors:
+  - family-names: Driver
+    given-names: Ian
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/iandriver/metal-linalg"
+keywords:
+  - apple-silicon
+  - metal
+  - mps
+  - pytorch
+  - linalg
+references:
+  - type: software
+    title: "fp8-mps-metal: Custom FP8 compute kernels for Apple Silicon (MPS)"
+    authors:
+      - name: "tashiscool"
+    repository-code: "https://github.com/tashiscool/fp8-mps-metal"
+    notes: "Source of the torch.mps.compile_shader runtime-kernel dispatch pattern and a catalog of MPS linalg gaps."
+  - type: article
+    title: "Performant Unified GPU Kernels for Portable Singular Value Computation Across Hardware and Precision"
+    authors:
+      - family-names: Alomairy
+        given-names: Rabab
+    year: 2025
+    identifiers:
+      - type: other
+        value: "arXiv:2508.06339"
+    url: "https://arxiv.org/abs/2508.06339"
+    notes: "NextLA.jl; confirmed the absence of SVD/eigh on Apple Metal and informed the Jacobi algorithm choice."
