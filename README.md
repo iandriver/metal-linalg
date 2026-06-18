@@ -13,6 +13,8 @@ It targets the regime the GPU actually wins: **batched many-small** matrices (pe
 per-cluster / per-window decompositions), one threadgroup per matrix, resident in
 threadgroup memory.
 
+![Op speedups on the Apple GPU](assets/speedups.png)
+
 ## Install
 
 ```bash
